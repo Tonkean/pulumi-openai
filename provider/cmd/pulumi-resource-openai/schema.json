@@ -18,6 +18,7 @@
     "language": {
         "csharp": {
             "packageReferences": {
+                "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.15.3",
                 "Pulumi": "3.*"
             },
             "compatibility": "tfbridge20"

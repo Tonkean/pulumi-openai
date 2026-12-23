@@ -174,6 +174,7 @@ func Provider() tfbridge.ProviderInfo {
 		CSharp: &tfbridge.CSharpInfo{
 			PackageReferences: map[string]string{
 				"Pulumi": "3.*",
+				"OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.15.3",
 			},
 		},
 	}

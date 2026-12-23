@@ -1,21 +1,32 @@
+version: "2"
 linters:
   enable:
-    - errcheck
     - goconst
-    - gofmt
     - gosec
-    - govet
-    - ineffassign
     - lll
-    - megacheck
     - misspell
     - nakedret
     - revive
     - unconvert
-    - unused
-  enable-all: false
-run:
-  skip-files:
-    - schema.go
-    - pulumiManifest.go
-  timeout: 20m
+  exclusions:
+    generated: lax
+    presets:
+      - comments
+      - common-false-positives
+      - legacy
+      - std-error-handling
+    paths:
+      - schema.go
+      - pulumiManifest.go
+      - third_party$
+      - builtin$
+      - examples$
+formatters:
+  enable:
+    - gofmt
+  exclusions:
+    generated: lax
+    paths:
+      - third_party$
+      - builtin$
+      - examples$
